@@ -16,6 +16,7 @@ namespace Governmental_Documents_System
         {
             Name=name;
             Password=password;
+           dkdkkd
         }
     }
 }
