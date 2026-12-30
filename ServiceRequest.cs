@@ -31,5 +31,33 @@ namespace Governmental_Documents_System
            
         }
         public ServiceRequest() { }
+
+        public static List<ServiceRequest> Load()
+        {
+            return null;
+        }
+
+        public static void Store(List<ServiceRequest> requests)
+        {
+
+        }
+
+        public static void Show(List<ServiceRequest> requests)
+        {
+            foreach (ServiceRequest item in requests)
+            {
+                Console.WriteLine(item);
+            }
+        }
+
+        public static double GetDeliveryFee(string destination)
+        {
+            return 0;
+        }
+
+        public override string ToString()
+        {
+            return $"RequestNumber: {RequestNumber}, ApplicationId: {ApplicationId}, Status: {Status}, Destination: {Destination}, TotalAmount: {TotalAmount}, CitizenName: {CitizenName}";
+        }
     }
 }

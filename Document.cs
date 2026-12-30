@@ -24,5 +24,28 @@ namespace Governmental_Documents_System
             Fee=fee;
         }
         public Document() { }
+
+        public static List<Document> Load()
+        {
+            return null;
+        }
+
+        public static void Store(List<Document> documents)
+        {
+
+        }
+
+        public static void Show(List<Document> documents)
+        {
+            foreach (Document item in documents)
+            {
+                Console.WriteLine(item);
+            }
+        }
+
+        public override string ToString()
+        {
+            return $"DocumentId: {Id}, DocumentName: {Name}, Category: {Category}, Fee: {Fee}";
+        }
     }
 }

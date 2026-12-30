@@ -24,7 +24,30 @@ namespace Governmental_Documents_System
             Subtotal = subtotal;
         }
         public Application() { }
+        
+        public static List<Application> Load()
+        {
+            return null;
+        }
 
+        public static void Store(List<Application> applications)
+        {
+
+        }
+
+        public static void Show(List<Application> applications)
+        {
+            foreach (Application item in applications)
+            {
+                Console.WriteLine(item);
+            }
+        }
+
+        public override string ToString()
+        {
+            string Documents = string.Join(",", Docs)??"";
+            return $"ApplicationId: {Id}, CitizenName: {CitizenName}, Docs: [{Documents}], Subtotal:{Subtotal}";
+        }
       
     }
 }

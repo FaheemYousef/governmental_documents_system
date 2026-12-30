@@ -22,5 +22,28 @@ namespace Governmental_Documents_System
            
         }
         public Payment() { }
+
+        public static List<Payment> Load()
+        {
+            return null;
+        }
+
+        public static void Store(List<Payment> payments)
+        {
+
+        }
+
+        public static void Show(List<Payment> payments)
+        {
+            foreach (Payment item in payments)
+            {
+                Console.WriteLine(item);
+            }
+        }
+
+        public override string ToString()
+        {
+            return $"PaymentId: {PaymentId}, RequestNumber: {RequestNumber}, Amount: {Amount}";
+        }
     }
 }

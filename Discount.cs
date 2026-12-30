@@ -18,5 +18,15 @@ namespace Governmental_Documents_System
             DiscountAmount=discountAmount;
         }
         public Discount() { }
+
+        public static List<Discount> Load()
+        {
+            return null;
+        }
+
+        public static void Store(List<Discount> discounts)
+        {
+
+        }
     }
 }
